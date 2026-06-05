@@ -1,0 +1,27 @@
+# local secrets and azd env
+.env
+.env.*
+!.env.example
+.azure/
+
+# generated/runtime files
+.files/
+.open-foundry/
+node_modules/
+*.log
+
+# open-foundry deploy skill — installed via `gh skill install`; keep the sample fresh BYO
+/.agents/skills/open-foundry/
+
+# open-foundry deploy output — regenerated on every deploy; keep the sample fresh BYO
+Dockerfile
+.dockerignore
+azure.yaml
+agent.yaml
+agent.manifest.yaml
+report.html
+
+# editor/os
+.DS_Store
+.vscode/
+.idea/
